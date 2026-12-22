@@ -24,7 +24,6 @@
 
 ```
 Kinema/
-├── .claude/                    # Claude相关文件（已加入gitignore）
 ├── changelogs/                 # 版本更新日志 ✓
 ├── docs/                       # 项目文档 ✓
 │   ├── .vitepress/            # VitePress配置
@@ -262,7 +261,6 @@ npx depcheck
 - 测试覆盖率 (`coverage/`)
 - IDE 配置 (`.vscode/`, `.idea/`)
 - 系统文件 (`.DS_Store`, `Thumbs.db`)
-- Claude 相关文件 (`.claude/`)
 - 临时文件 (`*.log`, `*.tmp`)
 
 ### 6.2 建议添加
